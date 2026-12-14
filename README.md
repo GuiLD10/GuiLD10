@@ -6,13 +6,12 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/SEU-USUARIO">
+  <a href="https://www.linkedin.com/in/guilherme-dallora/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:guilhermedallora10@gmail.com">
+  <a href="mailto:guilhermedallora100@gmail.com">
     <img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <img src="https://img.shields.io/badge/Campinas,_SP-1f2937?style=for-the-badge&logo=googlemaps&logoColor=white" />
 </p>
 
 ---
